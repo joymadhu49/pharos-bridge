@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --topnod-purple: #7B2CFF;
+  --topnod-purple-deep: #5E1FD9;
+  --topnod-purple-light: #9D5BFF;
+  --topnod-accent: #22D3EE;
+  --topnod-ink: #0A0A0A;
+  --topnod-surface: #FFFFFF;
+  --topnod-surface-alt: #F4F4F6;
+  --topnod-border: #EAEAEC;
+}
+
+html, body {
+  background: var(--topnod-surface);
+  color: var(--topnod-ink);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.topnod-logo-text {
+  background: linear-gradient(90deg, #7B2CFF 0%, #5E1FD9 50%, #22D3EE 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
