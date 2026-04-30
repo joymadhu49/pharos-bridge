@@ -3,17 +3,18 @@
 import { LiFiWidget, WidgetSkeleton, type WidgetConfig } from '@lifi/widget';
 import { ClientOnly } from './ClientOnly';
 import { WidgetEvents } from './WidgetEvents';
-import { PHAROS_CHAIN_ID, POPULAR_FROM_CHAINS } from '@/lib/chains';
+import { PHAROS_CHAIN_ID, POPULAR_CHAINS } from '@/lib/chains';
 
 const config: Partial<WidgetConfig> = {
   integrator: 'PharosBridge-TopNod',
   appearance: 'light',
   variant: 'compact',
   subvariant: 'default',
+  fromChain: 1,
   toChain: PHAROS_CHAIN_ID,
   chains: {
-    from: { allow: POPULAR_FROM_CHAINS },
-    to: { allow: [PHAROS_CHAIN_ID] },
+    from: { allow: POPULAR_CHAINS },
+    to: { allow: POPULAR_CHAINS },
   },
   hiddenUI: ['poweredBy', 'walletMenu'],
   theme: {

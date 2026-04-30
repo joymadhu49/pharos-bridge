@@ -13,4 +13,4 @@ export const PHAROS_MAINNET = {
   },
 } as const;
 
-export const POPULAR_FROM_CHAINS = [1, 10, 56, 137, 8453, 42161];
+export const POPULAR_CHAINS = [PHAROS_CHAIN_ID, 1, 8453, 42161, 10, 137, 56];
